@@ -80,5 +80,5 @@ ScaffoldMessenger.of(context).showSnackBar(...)
 | Sangat cepat | Lebih lambat dibanding hot reload |
 | Ideal untuk edit UI | Ideal saat ubah struktur logic / state |
 
-Hot Reload → update UI cepat tanpa kehilangan state
-Hot Restart → reset aplikasi & rebuild seluruh widget
+**Hot Reload** → update UI cepat tanpa kehilangan state
+**Hot Restart** → reset aplikasi & rebuild seluruh widget
