@@ -70,6 +70,7 @@ Pada tugas ini, digunakan **StatelessWidget** karena tombol hanya menampilkan Sn
 Contoh:
 ```dart
 ScaffoldMessenger.of(context).showSnackBar(...)
+```
 
 ## 6. Jelaskan konsep hot reload di Flutter dan bagaimana bedanya dengan hot restart!
 | Hot Reload | Hot Restart |
