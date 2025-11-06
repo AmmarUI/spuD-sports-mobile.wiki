@@ -70,3 +70,14 @@ Pada tugas ini, digunakan **StatelessWidget** karena tombol hanya menampilkan Sn
 Contoh:
 ```dart
 ScaffoldMessenger.of(context).showSnackBar(...)
+
+## 6. Jelaskan konsep hot reload di Flutter dan bagaimana bedanya dengan hot restart!
+| Hot Reload | Hot Restart |
+| --- | --- |
+| Memperbarui UI tanpa reset aplikasi | Mereset seluruh aplikasi dari awal |
+| State tetap | State hilang / aplikasi mulai ulang |
+| Sangat cepat | Lebih lambat dibanding hot reload |
+| Ideal untuk edit UI | Ideal saat ubah struktur logic / state |
+
+Hot Reload → update UI cepat tanpa kehilangan state
+Hot Restart → reset aplikasi & rebuild seluruh widget
